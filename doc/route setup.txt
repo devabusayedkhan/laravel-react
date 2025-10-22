@@ -1,0 +1,12 @@
+1. composer require tightenco/ziggy
+
+2. go to app.blade.php-> and add this @routes() in header
+
+3. //resources/js/types/global.d.ts
+
+	declare function route(
+  		name: string,
+  		params?: unknown,
+  		absolute?: boolean,
+  		config?: unknown
+	): string;

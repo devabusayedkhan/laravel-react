@@ -1,0 +1,145 @@
+/* 
+  Glassmorphism Styles
+
+  - Only two classes should be used:
+      1. Parent container: .glass-container
+      2. Glass element inside: .glass
+
+  - Apply .glass-container to the outer wrapper (for background, centering, etc.)
+  - Apply .glass to the inner card/container to get the iOS-style glass effect
+*/
+
+
+
+
+.glass-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('/assets/glass_bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+        Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+/* Glass wrapper */
+.glass {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 400px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+        Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+/* Headings inside glass */
+.glass h1,
+.glass h2,
+.glass h3,
+.glass h4,
+.glass label {
+    color: white;
+}
+
+/* Inputs */
+.glass input[type="text"],
+.glass input[type="email"],
+.glass input[type="password"],
+.glass input[type="number"],
+.glass textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.25);
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.glass input::placeholder,
+.glass textarea::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.glass input:focus,
+.glass textarea:focus {
+    background: rgba(255, 255, 255, 0.35);
+    border-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2);
+}
+
+/* Buttons */
+.glass button {
+    background: rgba(255, 255, 255, 0.25);
+    color: white;
+    padding: 0.75rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.glass button:hover {
+    background: rgba(255, 255, 255, 0.35);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Checkbox */
+.glass input[type="checkbox"] {
+    accent-color: #ffffffcc;
+}
+
+/* Links */
+.glass a {
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.glass a:hover {
+    color: white;
+}
+
+/* Input errors */
+.glass .input-error {
+    color: #ff6b6b;
+    font-size: 0.875rem;
+}
+
+/* Status messages */
+.glass .status-message {
+    color: #4ade80;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+
+/* Optional: make forms inside glass full width */
+.glass form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+/* Optional: scrollable if content overflows */
+.glass {
+    overflow: hidden;
+}

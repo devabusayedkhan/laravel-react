@@ -1,0 +1,150 @@
+
+//project setup step by step
+
+1. migration/user // $table->enum('role', ['user', 'admin'])->default('user');
+
+2. models ----------------
+
+	protected $fillable = [
+        	'name',
+        	'email',
+        	'password',
+        	'role'
+    	];
+
+3. commend // php artisan make:enum Enums/UserRole
+
+	namespace App\Enums;
+
+	enum UsersRole:string
+	{
+    		case User = 'user';
+    		case Admin = 'admin';
+	}
+
+4. models -----------------
+
+	protected function casts(): array
+    	{
+        	return [
+            		'email_verified_at' => 'datetime',
+            		'password' => 'hashed',
+            		'role' => UsersRole::class
+        	];
+    	}
+
+5. commend // php artisan make:seeder AdminSeeder
+
+	User::create([
+            "name" => "Abu Sayed khan",
+            "email" => "devabusayedkhan@gmail.com",
+            "password" => Hash::make('22222222'),
+            "role" => UsersRole::Admin
+        ]);
+   commend // php artisan db:seed
+
+6. middleware // php artisan make:middleware AdminMiddleware
+
+		//use Illuminate\Support\Facades\Auth;
+
+        	if (!Auth::check()) {
+            		return redirect()->route('login');
+        	}
+        
+        	if (Auth::user()->role !== UsersRole::Admin) {
+            		return redirect()->route('dashboard');
+        	}
+        	return $next($request);
+
+7. bootstrap/app.php
+	//add this aliace in middleware
+
+	$middleware->alias([
+            'admin' => AdminMiddleware::class,
+        ]);
+
+8. routes 
+	
+	Route::middleware(['auth', 'verified', 'admin'])->group(function () {
+    		Route::get('/admin/dashboard', function () {
+        		return Inertia::render('admin/dashboard');
+    		})->name('admin.dashboard');
+
+    		Route::get('/admin/post', function () {
+        		return Inertia::render('admin/post');
+    		})->name('admin.post');
+	});
+
+9. controllers/auth/AuthenticatedSessionController.php
+
+	public function store(LoginRequest $request): RedirectResponse
+    	{
+        	$request->authenticate();
+
+        	$request->session()->regenerate();
+
+        	if (Auth::user()->role === UsersRole::Admin) {
+            		return redirect()->intended(route('admin.dashboard', absolute: false));
+        	} else {
+            		return redirect()->intended(route('dashboard', absolute: false));
+        	}
+    	}
+
+10. resources/js/components/app-sidebar.tsx
+
+
+// type check
+export interface User {
+    id: number;
+    name: string;
+    email: string;
+    role: 'admin' | 'user';
+}
+
+export interface PageProps {
+    auth: {
+        user: User;
+    };
+    [key: string]: unknown;
+}
+
+function useMainNavItems(): NavItem[] {
+    const { props } = usePage<PageProps>(); // Inertia page props
+    const user = props.auth?.user;
+
+    const items: NavItem[] = [];
+
+    if (user?.role === 'admin') {
+        items.push(
+            {
+                title: 'Dashboard',
+                href: '/admin/dashboard',
+                icon: LayoutGrid,
+            },
+            {
+                title: 'Post Management',
+                href: '/admin/post',
+                icon: LayoutGrid,
+            },
+        );
+    }
+
+    if (user?.role === 'user') {
+        items.push({
+            title: 'Dashboard',
+            href: dashboard(),
+            icon: LayoutGrid,
+        });
+    }
+
+    return items;
+}
+
+export function AppSidebar() {
+    const mainNavItems = useMainNavItems();
+}
+
+
+
+
+

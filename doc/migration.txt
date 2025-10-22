@@ -1,0 +1,43 @@
+// new column add in privise table
+1. php artisan make:migration add_sell_price_to_products_table 
+2.
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::table('products', function (Blueprint $table) {
+            $table->string('sell_price')->after('ragular_price');
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::table('products', function (Blueprint $table) {
+            $table->dropColumn('sell_price');
+        }); 
+    }
+--------------------------------------------------------------
+
+-----------rollback--------
+// php artisan migrate:rollback --step=1
+------------------------------
+// rename column name
+	php artisan make:migration rename_oldName_to_newName_in_products_table
+	Schema::table('products', function (Blueprint $table) {
+            $table->renameColumn('sell_price','price');
+        });
+-------------------relationship-------------------
+
+1. /profiles/ One To One // user and profile relation	// এখানে একটা user এর আন্ডারে একটা user_id রাখা যাবে মানে এখন কেউ চাইলেই একজন user এর একটার বেশি profile তৈরি করতে পারবে না
+	$table->foreignId('user_id')->unique()->constrained();
+
+2. /products/ One To Many // category and product relation // এখানে একটা category আন্ডারে অনেক প্রডাক্ট থাকতে পারে.  যে কোন একটা category_id এখানে ব্যবহার করা যাবে।
+	$table->foreignId('category_id')->constrained();
+
+3. /product_tag/ Many To Many // php artisan make:migration create_product_tag_table
+	$table->foreignId('product_id')->constrained();
+	$table->foreignId('tag_id')->constrained();
