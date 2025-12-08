@@ -1,0 +1,47 @@
+/* Custom sk Shadow with tailwind css */
+/* card */
+/* use this background color in your site   #f3f4f6 */
+.skShadow {
+    background-color: #f3f4f6; /* Tailwind's bg-gray-100 */
+    box-shadow:
+    6px 6px 10px rgba(0, 0, 0, 0.1),
+    -6px -6px 10px rgba(255, 255, 255, 3.5);
+}
+
+
+
+/* use this background color in your site for dark mode  #1e2124 */
+.dark .skShadow {
+    background-color: #1e2124;
+    box-shadow:
+        6px 6px 10px rgba(0, 0, 0, 0.8),
+        -6px -6px 10px rgba(255, 255, 255, 0.05);
+}
+
+/* button */
+.skBtnShadow {
+    background-color: #f3f4f6; /* Tailwind's bg-gray-100 */
+    box-shadow:
+        6px 6px 10px rgba(0, 0, 0, 0.1),
+        -6px -6px 10px rgba(255, 255, 255, 3.5);
+}
+
+.skBtnShadow:hover {
+    background-color: #f3f4f6; /* Tailwind's bg-gray-100 */
+    box-shadow:
+        1px 1px 1px rgba(0, 0, 0, 0.1),
+        -1px -1px 1px rgba(255, 255, 255, 3.5);
+}
+
+.dark .skBtnShadow {
+    background-color: #1e2124;
+    box-shadow:
+        6px 6px 10px rgba(0, 0, 0, 0.8),
+        -6px -6px 10px rgba(255, 255, 255, 0.05);
+}
+
+.dark .skBtnShadow:hover {
+    box-shadow:
+        1px 1px 1px rgba(0, 0, 0, 0.8),
+        -1px -1px 1px rgba(255, 255, 255, 0.05);
+}

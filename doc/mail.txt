@@ -1,0 +1,12 @@
+// gmail configer
+1. go to gmail/Manage your Google Account/App password
+2. create a App password and copy Mail password
+3. // .env----------
+	MAIL_MAILER=smtp
+	MAIL_HOST=smtp.gmail.com
+	MAIL_PORT=587
+	MAIL_USERNAME=devabusayedkhan@gmail.com
+	MAIL_PASSWORD="vszz cazz waxc jxbb"
+	MAIL_FROM_ADDRESS="devabusayedkhan@gmail.com"
+	MAIL_FROM_NAME="${APP_NAME}"
+4.  php artisan make:mail ContactMail

@@ -1,0 +1,27 @@
+<div class="form-group row">
+    <label class="col-lg-3 col-form-label">Assign Zone:</label>
+    <div class="col-lg-9">
+        <select multiple="multiple" 
+              class="form-control selectUserZoneId"
+               data-fouc 
+               name="zone_id[]">
+                                                    
+            @foreach($zones as $zone)
+                 <option value="{{ $zone->id }}"
+                 	@if(isset($user) && is_array($user->zone_id) && in_array($zone->id, $user->zone_id))
+                 		selected
+                 	@endif
+                 >
+                         {{ $zone->name }}
+                  </option>
+             @endforeach
+                                    
+          </select>
+    </div>
+</div>
+
+--------------------jquery-----------------------
+$('.selectUserZoneId').select2({
+    placeholder: "Select Zones",
+    closeOnSelect: false
+});
