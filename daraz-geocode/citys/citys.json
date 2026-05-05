@@ -1,0 +1,16 @@
+[
+  { "id": 1, "division_id": 1, "name": "Barguna", "slug": "barguna" },
+  { "id": 2, "division_id": 1, "name": "Barishal - Agailjhara", "slug": "barishal-agailjhara" },
+  { "id": 3, "division_id": 1, "name": "Barishal - Babuganj", "slug": "barishal-babuganj" },
+  { "id": 4, "division_id": 1, "name": "Barishal - Bakerganj", "slug": "barishal-bakerganj" },
+  { "id": 5, "division_id": 1, "name": "Barishal - Gouranadi", "slug": "barishal-gouranadi" },
+  { "id": 6, "division_id": 1, "name": "Barishal - Hizla", "slug": "barishal-hizla" },
+  { "id": 7, "division_id": 1, "name": "Barishal - Mehendiganj", "slug": "barishal-mehendiganj" },
+  { "id": 8, "division_id": 1, "name": "Barishal - Muladi", "slug": "barishal-muladi" },
+  { "id": 9, "division_id": 1, "name": "Barishal - Town", "slug": "barishal-town" },
+  { "id": 10, "division_id": 1, "name": "Barishal - Uzirpur", "slug": "barishal-uzirpur" },
+  { "id": 11, "division_id": 1, "name": "Bhola", "slug": "bhola" },
+  { "id": 12, "division_id": 1, "name": "Jhalokati", "slug": "jhalokati" },
+  { "id": 13, "division_id": 1, "name": "Patuakhali", "slug": "patuakhali" },
+  { "id": 14, "division_id": 1, "name": "Pirojpur", "slug": "pirojpur" }
+]

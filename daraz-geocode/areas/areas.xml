@@ -1,0 +1,295 @@
+<areas>
+  <area><id>1</id><city_id>1</city_id><name>Barguna - Amtoli</name><slug>barguna-amtoli</slug></area>
+  <area><id>2</id><city_id>1</city_id><name>Barguna - Bamna</name><slug>barguna-bamna</slug></area>
+  <area><id>3</id><city_id>1</city_id><name>Barguna Government College</name><slug>barguna-government-college</slug></area>
+  <area><id>4</id><city_id>1</city_id><name>Barguna Sadar</name><slug>barguna-sadar</slug></area>
+  <area><id>5</id><city_id>1</city_id><name>Barguna Taltali</name><slug>barguna-taltali</slug></area>
+  <area><id>6</id><city_id>1</city_id><name>Barguna West Police Farry</name><slug>barguna-west-police-farry</slug></area>
+  <area><id>7</id><city_id>1</city_id><name>Betagi</name><slug>betagi</slug></area>
+  <area><id>8</id><city_id>1</city_id><name>Darul Ulum</name><slug>darul-ulum</slug></area>
+  <area><id>9</id><city_id>1</city_id><name>Kakchira</name><slug>kakchira</slug></area>
+  <area><id>10</id><city_id>1</city_id><name>Nali Bandar</name><slug>nali-bandar</slug></area>
+  <area><id>11</id><city_id>1</city_id><name>Patharghata</name><slug>patharghata</slug></area>
+  <area><id>12</id><city_id>2</city_id><name>Agailjhara Bazar</name><slug>agailjhara-bazar</slug></area>
+  <area><id>13</id><city_id>2</city_id><name>Agailjhara Sadar</name><slug>agailjhara-sadar</slug></area>
+  <area><id>14</id><city_id>2</city_id><name>Gaila</name><slug>gaila</slug></area>
+  <area><id>15</id><city_id>2</city_id><name>Paisarhat</name><slug>paisarhat</slug></area>
+    <area><id>16</id><city_id>3</city_id><name>Babuganj Sadar</name><slug>babuganj-sadar</slug></area>
+  <area><id>17</id><city_id>3</city_id><name>Barishal Cadet College</name><slug>barishal-cadet-college</slug></area>
+  <area><id>18</id><city_id>3</city_id><name>Chandpasha</name><slug>chandpasha</slug></area>
+  <area><id>19</id><city_id>3</city_id><name>Dehergoti</name><slug>dehergoti</slug></area>
+  <area><id>20</id><city_id>3</city_id><name>Guthia</name><slug>guthia</slug></area>
+  <area><id>21</id><city_id>3</city_id><name>Madhabpasha</name><slug>madhabpasha</slug></area>
+  <area><id>22</id><city_id>3</city_id><name>Nizamuddin College</name><slug>nizamuddin-college</slug></area>
+  <area><id>23</id><city_id>3</city_id><name>Rahamatpur</name><slug>rahamatpur</slug></area>
+  <area><id>24</id><city_id>3</city_id><name>Thakur Mallik</name><slug>thakur-mallik</slug></area>
+    <area><id>25</id><city_id>4</city_id><name>Bakerganj Darial</name><slug>bakerganj-darial</slug></area>
+  <area><id>26</id><city_id>4</city_id><name>Charamandi</name><slug>charamandi</slug></area>
+  <area><id>27</id><city_id>4</city_id><name>Garuria</name><slug>garuria</slug></area>
+  <area><id>28</id><city_id>4</city_id><name>Kalaskati</name><slug>kalaskati</slug></area>
+  <area><id>29</id><city_id>4</city_id><name>Padri Shibpur</name><slug>padri-shibpur</slug></area>
+  <area><id>30</id><city_id>4</city_id><name>Sahebganj</name><slug>sahebganj</slug></area>
+    <area><id>31</id><city_id>5</city_id><name>Batajor</name><slug>batajor</slug></area>
+  <area><id>32</id><city_id>5</city_id><name>Gouranadi Launch Ghat</name><slug>gouranadi-launch-ghat</slug></area>
+  <area><id>33</id><city_id>5</city_id><name>Gouranadi Sadar</name><slug>gouranadi-sadar</slug></area>
+  <area><id>34</id><city_id>5</city_id><name>Kashemabad</name><slug>kashemabad</slug></area>
+  <area><id>35</id><city_id>5</city_id><name>Mridha market</name><slug>mridha-market</slug></area>
+  <area><id>36</id><city_id>5</city_id><name>Tarki Bandar</name><slug>tarki-bandar</slug></area>
+  <area><id>37</id><city_id>6</city_id><name>Barajalia Sadar</name><slug>barajalia-sadar</slug></area>
+  <area><id>38</id><city_id>6</city_id><name>Memania</name><slug>memania</slug></area>
+  <area><id>39</id><city_id>6</city_id><name>Osman Manjil</name><slug>osman-manjil</slug></area>
+    <area><id>40</id><city_id>7</city_id><name>Langutia</name><slug>langutia</slug></area>
+  <area><id>41</id><city_id>7</city_id><name>Laskarpur</name><slug>laskarpur</slug></area>
+  <area><id>42</id><city_id>7</city_id><name>Mehendiganj Sadar</name><slug>mehendiganj-sadar</slug></area>
+  <area><id>43</id><city_id>7</city_id><name>Ulania</name><slug>ulania</slug></area>
+  <area><id>44</id><city_id>8</city_id><name>Bara Madhab rayer char</name><slug>bara-madhab-rayer-char</slug></area>
+  <area><id>45</id><city_id>8</city_id><name>Charkalekhan</name><slug>charkalekhan</slug></area>
+  <area><id>46</id><city_id>8</city_id><name>Kazirchar</name><slug>kazirchar</slug></area>
+  <area><id>47</id><city_id>8</city_id><name>Muladi Sadar</name><slug>muladi-sadar</slug></area>
+  <area><id>48</id><city_id>9</city_id><name>Barishal Kazipara</name><slug>barishal-kazipara</slug></area>
+  <area><id>49</id><city_id>9</city_id><name>Barishal Sadar</name><slug>barishal-sadar</slug></area>
+  <area><id>50</id><city_id>9</city_id><name>Bibir Pukur</name><slug>bibir-pukur</slug></area>
+  <area><id>51</id><city_id>9</city_id><name>Bukhainagar</name><slug>bukhainagar</slug></area>
+  <area><id>52</id><city_id>9</city_id><name>Chahutpur</name><slug>chahutpur</slug></area>
+  <area><id>53</id><city_id>9</city_id><name>Jaguarhat</name><slug>jaguarhat</slug></area>
+  <area><id>54</id><city_id>9</city_id><name>Kashipur</name><slug>kashipur</slug></area>
+  <area><id>55</id><city_id>9</city_id><name>Kawnia</name><slug>kawnia</slug></area>
+  <area><id>56</id><city_id>9</city_id><name>Moth Baria</name><slug>moth-baria</slug></area>
+  <area><id>57</id><city_id>9</city_id><name>Natun Bazar</name><slug>natun-bazar</slug></area>
+  <area><id>58</id><city_id>9</city_id><name>Patang</name><slug>patang</slug></area>
+  <area><id>59</id><city_id>9</city_id><name>Rajmahal</name><slug>rajmahal</slug></area>
+  <area><id>60</id><city_id>9</city_id><name>Rupatali</name><slug>rupatali</slug></area>
+  <area><id>61</id><city_id>9</city_id><name>Sadar Upazila</name><slug>sadar-upazila</slug></area>
+  <area><id>62</id><city_id>9</city_id><name>Sagardi</name><slug>sagardi</slug></area>
+  <area><id>63</id><city_id>9</city_id><name>Saheberhat</name><slug>saheberhat</slug></area>
+  <area><id>64</id><city_id>9</city_id><name>Sugandia</name><slug>sugandia</slug></area>
+  <area><id>65</id><city_id>9</city_id><name>Taltali</name><slug>taltali</slug></area>
+  <area><id>66</id><city_id>9</city_id><name>Tia Khali</name><slug>tia-khali</slug></area>
+  <area><id>67</id><city_id>10</city_id><name>Dakuarhat</name><slug>dakuarhat</slug></area>
+  <area><id>68</id><city_id>10</city_id><name>Dhamura</name><slug>dhamura</slug></area>
+  <area><id>69</id><city_id>10</city_id><name>Jugirkanda</name><slug>jugirkanda</slug></area>
+  <area><id>70</id><city_id>10</city_id><name>Shikarpur</name><slug>shikarpur</slug></area>
+  <area><id>71</id><city_id>10</city_id><name>Uzirpur Bazar</name><slug>uzirpur-bazar</slug></area>
+  <area><id>72</id><city_id>10</city_id><name>Uzirpur Sadar</name><slug>uzirpur-sadar</slug></area>
+  <area><id>73</id><city_id>10</city_id><name>Wazirpur Bazar</name><slug>wazirpur-bazar</slug></area>
+  <area><id>74</id><city_id>11</city_id><name>Abhohawa Office Road</name><slug>abhohawa-office-road</slug></area>
+  <area><id>75</id><city_id>11</city_id><name>Ali Nagar</name><slug>ali-nagar</slug></area>
+  <area><id>76</id><city_id>11</city_id><name>Bangla School Mor</name><slug>bangla-school-mor</slug></area>
+  <area><id>77</id><city_id>11</city_id><name>Banker Hat</name><slug>banker-hat</slug></area>
+  <area><id>78</id><city_id>11</city_id><name>Bhola Bapta</name><slug>bhola-bapta</slug></area>
+  <area><id>79</id><city_id>11</city_id><name>Bhola Boys School Road</name><slug>bhola-boys-school-road</slug></area>
+  <area><id>80</id><city_id>11</city_id><name>Bhola Central Post Office</name><slug>bhola-central-post-office</slug></area>
+  <area><id>81</id><city_id>11</city_id><name>Bhola Collage Road</name><slug>bhola-collage-road</slug></area>
+  <area><id>82</id><city_id>11</city_id><name>Bhola Girls Collage Road</name><slug>bhola-girls-collage-road</slug></area>
+  <area><id>83</id><city_id>11</city_id><name>Bhola Natun Bazar</name><slug>bhola-natun-bazar</slug></area>
+  <area><id>84</id><city_id>11</city_id><name>Bhola Pranishompod Road</name><slug>bhola-pranishompod-road</slug></area>
+  <area><id>85</id><city_id>11</city_id><name>Bhola Sadar</name><slug>bhola-sadar</slug></area>
+  <area><id>86</id><city_id>11</city_id><name>Bhola Sadar Hospital Road</name><slug>bhola-sadar-hospital-road</slug></area>
+  <area><id>87</id><city_id>11</city_id><name>Bhola Ukil Para</name><slug>bhola-ukil-para</slug></area>
+  <area><id>88</id><city_id>11</city_id><name>Borhanuddin UPO</name><slug>borhanuddin-upo</slug></area>
+  <area><id>89</id><city_id>11</city_id><name>Charfashion</name><slug>charfashion</slug></area>
+  <area><id>90</id><city_id>11</city_id><name>Char Kalmi</name><slug>char-kalmi</slug></area>
+  <area><id>91</id><city_id>11</city_id><name>Chornoyabad</name><slug>chornoyabad</slug></area>
+  <area><id>92</id><city_id>11</city_id><name>Chorshami</name><slug>chorshami</slug></area>
+  <area><id>93</id><city_id>11</city_id><name>Daurihat</name><slug>daurihat</slug></area>
+  <area><id>94</id><city_id>11</city_id><name>Dorga Road</name><slug>dorga-road</slug></area>
+  <area><id>95</id><city_id>11</city_id><name>Doulatkhan</name><slug>doulatkhan</slug></area>
+  <area><id>96</id><city_id>11</city_id><name>Dularhat</name><slug>dularhat</slug></area>
+  <area><id>97</id><city_id>11</city_id><name>Gazaria</name><slug>gazaria</slug></area>
+  <area><id>98</id><city_id>11</city_id><name>Hajipur</name><slug>hajipur</slug></area>
+  <area><id>99</id><city_id>11</city_id><name>Hajirhat</name><slug>hajirhat</slug></area>
+  <area><id>100</id><city_id>11</city_id><name>Hatshoshiganj</name><slug>hatshoshiganj</slug></area>
+  <area><id>101</id><city_id>11</city_id><name>Jamiralota</name><slug>jamiralota</slug></area>
+  <area><id>102</id><city_id>11</city_id><name>Joynagar</name><slug>joynagar</slug></area>
+  <area><id>103</id><city_id>11</city_id><name>Kalibari Road</name><slug>kalibari-road</slug></area>
+  <area><id>104</id><city_id>11</city_id><name>Kalikhola Road</name><slug>kalikhola-road</slug></area>
+  <area><id>105</id><city_id>11</city_id><name>Keramatganj</name><slug>keramatganj</slug></area>
+  <area><id>106</id><city_id>11</city_id><name>Lalmohan UPO</name><slug>lalmohan-upo</slug></area>
+  <area><id>107</id><city_id>11</city_id><name>Mirzakalu</name><slug>mirzakalu</slug></area>
+  <area><id>108</id><city_id>11</city_id><name>Monpura</name><slug>monpura</slug></area>
+  <area><id>109</id><city_id>11</city_id><name>Mostofa Kamal Bus Stand</name><slug>mostofa-kamal-bus-stand</slug></area>
+  <area><id>110</id><city_id>11</city_id><name>Nasir Mazi</name><slug>nasir-mazi</slug></area>
+  <area><id>111</id><city_id>11</city_id><name>New Elisha Bus Stand</name><slug>new-elisha-bus-stand</slug></area>
+  <area><id>112</id><city_id>11</city_id><name>Nobi Pur</name><slug>nobi-pur</slug></area>
+  <area><id>113</id><city_id>11</city_id><name>Old Elisha Bus Stand</name><slug>old-elisha-bus-stand</slug></area>
+  <area><id>114</id><city_id>11</city_id><name>P.T.I Road</name><slug>p-t-i-road</slug></area>
+  <area><id>115</id><city_id>11</city_id><name>Pouro Khathali</name><slug>pouro-khathali</slug></area>
+  <area><id>116</id><city_id>11</city_id><name>Roton Pur</name><slug>roton-pur</slug></area>
+  <area><id>117</id><city_id>11</city_id><name>Sodurchar</name><slug>sodurchar</slug></area>
+  <area><id>118</id><city_id>11</city_id><name>Tazumuddin</name><slug>tazumuddin</slug></area>
+  <area><id>119</id><city_id>11</city_id><name>Western Para</name><slug>western-para</slug></area>
+    <area><id>120</id><city_id>12</city_id><name>Alam Market</name><slug>alam-market</slug></area>
+  <area><id>121</id><city_id>12</city_id><name>Amtola Bazar</name><slug>amtola-bazar</slug></area>
+  <area><id>122</id><city_id>12</city_id><name>Amua</name><slug>amua</slug></area>
+  <area><id>123</id><city_id>12</city_id><name>Amua Bazar</name><slug>amua-bazar</slug></area>
+  <area><id>124</id><city_id>12</city_id><name>Amua Zero Point</name><slug>amua-zero-point</slug></area>
+  <area><id>125</id><city_id>12</city_id><name>Aorabunia Dokkhinpar Bazar</name><slug>aorabunia-dokkhinpar-bazar</slug></area>
+  <area><id>126</id><city_id>12</city_id><name>Bablatola Bazar</name><slug>bablatola-bazar</slug></area>
+  <area><id>127</id><city_id>12</city_id><name>Baidarapur</name><slug>baidarapur</slug></area>
+  <area><id>128</id><city_id>12</city_id><name>Banai Bazar</name><slug>banai-bazar</slug></area>
+  <area><id>129</id><city_id>12</city_id><name>Bashonda</name><slug>bashonda</slug></area>
+  <area><id>130</id><city_id>12</city_id><name>Baukathi</name><slug>baukathi</slug></area>
+  <area><id>131</id><city_id>12</city_id><name>Beerkathi</name><slug>beerkathi</slug></area>
+  <area><id>132</id><city_id>12</city_id><name>Bhairabpasha</name><slug>bhairabpasha</slug></area>
+  <area><id>133</id><city_id>12</city_id><name>Bhavanipur Launch Station</name><slug>bhavanipur-launch-station</slug></area>
+  <area><id>134</id><city_id>12</city_id><name>Binapani Bazar</name><slug>binapani-bazar</slug></area>
+  <area><id>135</id><city_id>12</city_id><name>Binoy Khathi</name><slug>binoy-khathi</slug></area>
+  <area><id>136</id><city_id>12</city_id><name>Bisic Silponogori Jhalokhati</name><slug>bisic-silponogori-jhalokhati</slug></area>
+  <area><id>137</id><city_id>12</city_id><name>Bot Tola Bazar</name><slug>bot-tola-bazar</slug></area>
+  <area><id>138</id><city_id>12</city_id><name>C&B Bazar</name><slug>c-b-bazar</slug></area>
+  <area><id>139</id><city_id>12</city_id><name>Centrer Hat</name><slug>centrer-hat</slug></area>
+  <area><id>140</id><city_id>12</city_id><name>Chailar Char</name><slug>chailar-char</slug></area>
+  <area><id>141</id><city_id>12</city_id><name>Charukhan</name><slug>charukhan</slug></area>
+  <area><id>142</id><city_id>12</city_id><name>Dapdapia Launch Ghat</name><slug>dapdapia-launch-ghat</slug></area>
+  <area><id>143</id><city_id>12</city_id><name>Darul Habib Khanka Sharif Dapdapia Barishal</name><slug>darul-habib-khanka-sharif-dapdapia-barishal</slug></area>
+  <area><id>144</id><city_id>12</city_id><name>Deulkati</name><slug>deulkati</slug></area>
+  <area><id>145</id><city_id>12</city_id><name>Dopdipia Fish Bazar</name><slug>dopdipia-fish-bazar</slug></area>
+  <area><id>146</id><city_id>12</city_id><name>Fokir Market</name><slug>fokir-market</slug></area>
+  <area><id>147</id><city_id>12</city_id><name>Gabha</name><slug>gabha</slug></area>
+  <area><id>148</id><city_id>12</city_id><name>Gabkhan</name><slug>gabkhan</slug></area>
+  <area><id>149</id><city_id>12</city_id><name>Galua Bazar</name><slug>galua-bazar</slug></area>
+  <area><id>150</id><city_id>12</city_id><name>Gopalpur Pochchim Para</name><slug>gopalpur-pochchim-para</slug></area>
+  <area><id>151</id><city_id>12</city_id><name>Guachitra Bazar</name><slug>guachitra-bazar</slug></area>
+  <area><id>152</id><city_id>12</city_id><name>Guhuder Bazar</name><slug>guhuder-bazar</slug></area>
+  <area><id>153</id><city_id>12</city_id><name>Hadua Bazar</name><slug>hadua-bazar</slug></area>
+  <area><id>154</id><city_id>12</city_id><name>Hodua Launch Terminal</name><slug>hodua-launch-terminal</slug></area>
+  <area><id>155</id><city_id>12</city_id><name>Islamia Bazar</name><slug>islamia-bazar</slug></area>
+  <area><id>156</id><city_id>12</city_id><name>Jhalokati Sadar</name><slug>jhalokati-sadar</slug></area>
+  <area><id>157</id><city_id>12</city_id><name>Kachua Ferry Terminal</name><slug>kachua-ferry-terminal</slug></area>
+  <area><id>158</id><city_id>12</city_id><name>Kathalia</name><slug>kathalia</slug></area>
+  <area><id>159</id><city_id>12</city_id><name>Khejurtala Bazar</name><slug>khejurtala-bazar</slug></area>
+  <area><id>160</id><city_id>12</city_id><name>Kirtipasha</name><slug>kirtipasha</slug></area>
+  <area><id>161</id><city_id>12</city_id><name>Kolakopa Bazar</name><slug>kolakopa-bazar</slug></area>
+  <area><id>162</id><city_id>12</city_id><name>Kulkhathi Bazar</name><slug>kulkhathi-bazar</slug></area>
+  <area><id>163</id><city_id>12</city_id><name>Magar Bazar</name><slug>magar-bazar</slug></area>
+  <area><id>164</id><city_id>12</city_id><name>Mahtab Malta Bagan</name><slug>mahtab-malta-bagan</slug></area>
+  <area><id>165</id><city_id>12</city_id><name>Manpasha</name><slug>manpasha</slug></area>
+  <area><id>166</id><city_id>12</city_id><name>Mohajon Bazar</name><slug>mohajon-bazar</slug></area>
+  <area><id>167</id><city_id>12</city_id><name>Mollar Hatt Bazar</name><slug>mollar-hatt-bazar</slug></area>
+  <area><id>168</id><city_id>12</city_id><name>Morichbunia Bazar</name><slug>morichbunia-bazar</slug></area>
+  <area><id>169</id><city_id>12</city_id><name>Mothbari</name><slug>mothbari</slug></area>
+  <area><id>170</id><city_id>12</city_id><name>Munsirabad Bazar Jhalokati Shouljalia</name><slug>munsirabad-bazar-jhalokati-shouljalia</slug></area>
+  <area><id>171</id><city_id>12</city_id><name>Nabagram</name><slug>nabagram</slug></area>
+  <area><id>172</id><city_id>12</city_id><name>Nalchhiti</name><slug>nalchhiti</slug></area>
+  <area><id>173</id><city_id>12</city_id><name>Nathullabadh</name><slug>nathullabadh</slug></area>
+  <area><id>174</id><city_id>12</city_id><name>Navagram</name><slug>navagram</slug></area>
+  <area><id>175</id><city_id>12</city_id><name>Notun Hath Bazar Jhalokathi Ranapasha</name><slug>notun-hath-bazar-jhalokathi-ranapasha</slug></area>
+  <area><id>176</id><city_id>12</city_id><name>Noyarasta Bazar</name><slug>noyarasta-bazar</slug></area>
+  <area><id>177</id><city_id>12</city_id><name>Panchagram Bazar</name><slug>panchagram-bazar</slug></area>
+  <area><id>178</id><city_id>12</city_id><name>Patikhal Ghata Bazar</name><slug>patikhal-ghata-bazar</slug></area>
+  <area><id>179</id><city_id>12</city_id><name>Pingri</name><slug>pingri</slug></area>
+  <area><id>180</id><city_id>12</city_id><name>Ponabalia Bazar</name><slug>ponabalia-bazar</slug></area>
+  <area><id>181</id><city_id>12</city_id><name>Protap</name><slug>protap</slug></area>
+  <area><id>182</id><city_id>12</city_id><name>Rajapur</name><slug>rajapur</slug></area>
+  <area><id>183</id><city_id>12</city_id><name>Rajapur Jhalokatii</name><slug>rajapur-jhalokatii</slug></area>
+  <area><id>184</id><city_id>12</city_id><name>Satani Bazar</name><slug>satani-bazar</slug></area>
+  <area><id>185</id><city_id>12</city_id><name>Shakherhat</name><slug>shakherhat</slug></area>
+  <area><id>186</id><city_id>12</city_id><name>Shameer Hat</name><slug>shameer-hat</slug></area>
+  <area><id>187</id><city_id>12</city_id><name>Shekherhat</name><slug>shekherhat</slug></area>
+  <area><id>188</id><city_id>12</city_id><name>Shoulajalia</name><slug>shoulajalia</slug></area>
+  <area><id>189</id><city_id>12</city_id><name>South Palot Launch Terminal</name><slug>south-palot-launch-terminal</slug></area>
+  <area><id>190</id><city_id>12</city_id><name>Taltola Bazar</name><slug>taltola-bazar</slug></area>
+  <area><id>191</id><city_id>12</city_id><name>Tekerhat Bazar</name><slug>tekerhat-bazar</slug></area>
+  <area><id>192</id><city_id>12</city_id><name>Ukel Bazzar</name><slug>ukel-bazzar</slug></area>
+  <area><id>193</id><city_id>12</city_id><name>Uttar Bikna</name><slug>uttar-bikna</slug></area>
+  <area><id>194</id><city_id>12</city_id><name>Zahatola Bazar</name><slug>zahatola-bazar</slug></area>
+  <area><id>195</id><city_id>13</city_id><name>Auliapur</name><slug>auliapur</slug></area>
+<area><id>196</id><city_id>13</city_id><name>Bagabandar</name><slug>bagabandar</slug></area>
+<area><id>197</id><city_id>13</city_id><name>Barabighai</name><slug>barabighai</slug></area>
+<area><id>198</id><city_id>13</city_id><name>Bauphal</name><slug>bauphal</slug></area>
+<area><id>199</id><city_id>13</city_id><name>Birpasha</name><slug>birpasha</slug></area>
+<area><id>200</id><city_id>13</city_id><name>Char Montaz</name><slug>char-montaz</slug></area>
+<area><id>201</id><city_id>13</city_id><name>Dashmina</name><slug>dashmina</slug></area>
+<area><id>202</id><city_id>13</city_id><name>Dumkee</name><slug>dumkee</slug></area>
+<area><id>203</id><city_id>13</city_id><name>Galachipa</name><slug>galachipa</slug></area>
+<area><id>204</id><city_id>13</city_id><name>Gazipur Bandar</name><slug>gazipur-bandar</slug></area>
+<area><id>205</id><city_id>13</city_id><name>Hetalia Badhghat</name><slug>hetalia-badhghat</slug></area>
+<area><id>206</id><city_id>13</city_id><name>Jainkathi</name><slug>jainkathi</slug></area>
+<area><id>207</id><city_id>13</city_id><name>Kalaia</name><slug>kalaia</slug></area>
+<area><id>208</id><city_id>13</city_id><name>Kalapara - Galachipa</name><slug>kalapara-galachipa</slug></area>
+<area><id>209</id><city_id>13</city_id><name>Kalishari</name><slug>kalishari</slug></area>
+<area><id>210</id><city_id>13</city_id><name>Katpotti</name><slug>katpotti</slug></area>
+<area><id>211</id><city_id>13</city_id><name>Khepupara</name><slug>khepupara</slug></area>
+<area><id>212</id><city_id>13</city_id><name>Kuakata</name><slug>kuakata</slug></area>
+<area><id>213</id><city_id>13</city_id><name>Lebukhali</name><slug>lebukhali</slug></area>
+<area><id>214</id><city_id>13</city_id><name>Lohalia</name><slug>lohalia</slug></area>
+<area><id>215</id><city_id>13</city_id><name>Mahipur</name><slug>mahipur</slug></area>
+<area><id>216</id><city_id>13</city_id><name>Marichbunia</name><slug>marichbunia</slug></area>
+<area><id>217</id><city_id>13</city_id><name>Mirjaganj Sarak</name><slug>mirjaganj-sarak</slug></area>
+<area><id>218</id><city_id>13</city_id><name>Mitha Pukur Par</name><slug>mitha-pukur-par</slug></area>
+<area><id>219</id><city_id>13</city_id><name>Moukaran</name><slug>moukaran</slug></area>
+<area><id>220</id><city_id>13</city_id><name>Mukul Cinema Hall</name><slug>mukul-cinema-hall</slug></area>
+<area><id>221</id><city_id>13</city_id><name>Nobab Para</name><slug>nobab-para</slug></area>
+<area><id>222</id><city_id>13</city_id><name>Patuakhali Banani</name><slug>patuakhali-banani</slug></area>
+<area><id>223</id><city_id>13</city_id><name>Patuakhali Jailkhana Road</name><slug>patuakhali-jailkhana-road</slug></area>
+<area><id>224</id><city_id>13</city_id><name>Patuakhali Medical College Hospital</name><slug>patuakhali-medical-college-hospital</slug></area>
+<area><id>225</id><city_id>13</city_id><name>Patuakhali Notun Bazar</name><slug>patuakhali-notun-bazar</slug></area>
+<area><id>226</id><city_id>13</city_id><name>Patuakhali Pourosova</name><slug>patuakhali-pourosova</slug></area>
+<area><id>227</id><city_id>13</city_id><name>Patuakhali Puran Bazar</name><slug>patuakhali-puran-bazar</slug></area>
+<area><id>228</id><city_id>13</city_id><name>Patuakhali Sadar</name><slug>patuakhali-sadar</slug></area>
+<area><id>229</id><city_id>13</city_id><name>Patuakhali Shilpokola Academy</name><slug>patuakhali-shilpokola-academy</slug></area>
+<area><id>230</id><city_id>13</city_id><name>Rangabali</name><slug>rangabali</slug></area>
+<area><id>231</id><city_id>13</city_id><name>Subidkhali</name><slug>subidkhali</slug></area>
+<area><id>232</id><city_id>14</city_id><name>Amla Para</name><slug>amla-para</slug></area>
+<area><id>233</id><city_id>14</city_id><name>Banaripara</name><slug>banaripara</slug></area>
+<area><id>234</id><city_id>14</city_id><name>Betmor Natun Hat</name><slug>betmor-natun-hat</slug></area>
+<area><id>235</id><city_id>14</city_id><name>Bhandaria</name><slug>bhandaria</slug></area>
+<area><id>236</id><city_id>14</city_id><name>Bolaka Club Road</name><slug>bolaka-club-road</slug></area>
+<area><id>237</id><city_id>14</city_id><name>Bolassor Bridge</name><slug>bolassor-bridge</slug></area>
+<area><id>238</id><city_id>14</city_id><name>Boro Mosjid</name><slug>boro-mosjid</slug></area>
+<area><id>239</id><city_id>14</city_id><name>C.I Para</name><slug>ci-para</slug></area>
+<area><id>240</id><city_id>14</city_id><name>Chakhar</name><slug>chakhar</slug></area>
+<area><id>241</id><city_id>14</city_id><name>Damudar Bridge</name><slug>damudar-bridge</slug></area>
+<area><id>242</id><city_id>14</city_id><name>Darus Sunnat</name><slug>darus-sunnat</slug></area>
+<area><id>243</id><city_id>14</city_id><name>Dhaoa</name><slug>dhaoa</slug></area>
+<area><id>244</id><city_id>14</city_id><name>Dokhin Shikar Pur</name><slug>dokhin-shikar-pur</slug></area>
+<area><id>245</id><city_id>14</city_id><name>Dopa Bara</name><slug>dopa-bara</slug></area>
+<area><id>246</id><city_id>14</city_id><name>Duppasa</name><slug>duppasa</slug></area>
+<area><id>247</id><city_id>14</city_id><name>Gulishakhali</name><slug>gulishakhali</slug></area>
+<area><id>248</id><city_id>14</city_id><name>Hularhat</name><slug>hularhat</slug></area>
+<area><id>249</id><city_id>14</city_id><name>Jalabari</name><slug>jalabari</slug></area>
+<area><id>250</id><city_id>14</city_id><name>Jolagati</name><slug>jolagati</slug></area>
+<area><id>251</id><city_id>14</city_id><name>Joykul</name><slug>joykul</slug></area>
+<area><id>252</id><city_id>14</city_id><name>Kanudashkathi</name><slug>kanudashkathi</slug></area>
+<area><id>253</id><city_id>14</city_id><name>Kaukhali</name><slug>kaukhali</slug></area>
+<area><id>254</id><city_id>14</city_id><name>Kaurikhara</name><slug>kaurikhara</slug></area>
+<area><id>255</id><city_id>14</city_id><name>Keundia</name><slug>keundia</slug></area>
+<area><id>256</id><city_id>14</city_id><name>Masim Pur</name><slug>masim-pur</slug></area>
+<area><id>257</id><city_id>14</city_id><name>Matani Road</name><slug>matani-road</slug></area>
+<area><id>258</id><city_id>14</city_id><name>Mathbaria</name><slug>mathbaria</slug></area>
+<area><id>259</id><city_id>14</city_id><name>Mohila College Road</name><slug>mohila-college-road</slug></area>
+<area><id>260</id><city_id>14</city_id><name>Muchi Para</name><slug>muchi-para</slug></area>
+<area><id>261</id><city_id>14</city_id><name>Nazirpur</name><slug>nazirpur</slug></area>
+<area><id>262</id><city_id>14</city_id><name>Nirer Goli</name><slug>nirer-goli</slug></area>
+<area><id>263</id><city_id>14</city_id><name>Parerhat</name><slug>parerhat</slug></area>
+<area><id>264</id><city_id>14</city_id><name>Pirojpur Adarsha Para</name><slug>pirojpur-adarsha-para</slug></area>
+<area><id>265</id><city_id>14</city_id><name>Pirojpur Boropul</name><slug>pirojpur-boropul</slug></area>
+<area><id>266</id><city_id>14</city_id><name>Pirojpur Bot Tola</name><slug>pirojpur-bot-tola</slug></area>
+<area><id>267</id><city_id>14</city_id><name>Pirojpur College Road</name><slug>pirojpur-college-road</slug></area>
+<area><id>268</id><city_id>14</city_id><name>Pirojpur Dc Office</name><slug>pirojpur-dc-office</slug></area>
+<area><id>269</id><city_id>14</city_id><name>Pirojpur Judge Court</name><slug>pirojpur-judge-court</slug></area>
+<area><id>270</id><city_id>14</city_id><name>Pirojpur Lged</name><slug>pirojpur-lged</slug></area>
+<area><id>271</id><city_id>14</city_id><name>Pirojpur New Bus Stand</name><slug>pirojpur-new-bus-stand</slug></area>
+<area><id>272</id><city_id>14</city_id><name>Pirojpur P.T.I Road</name><slug>pirojpur-pti-road</slug></area>
+<area><id>273</id><city_id>14</city_id><name>Pirojpur Palpara</name><slug>pirojpur-palpara</slug></area>
+<area><id>274</id><city_id>14</city_id><name>Pirojpur Police Line</name><slug>pirojpur-police-line</slug></area>
+<area><id>275</id><city_id>14</city_id><name>Pirojpur Police Station</name><slug>pirojpur-police-station</slug></area>
+<area><id>276</id><city_id>14</city_id><name>Pirojpur Post Office</name><slug>pirojpur-post-office</slug></area>
+<area><id>277</id><city_id>14</city_id><name>Pirojpur Pouro Shoshan</name><slug>pirojpur-pouro-shoshan</slug></area>
+<area><id>278</id><city_id>14</city_id><name>Pirojpur Puran Pouroshova Road</name><slug>pirojpur-puran-pouroshova-road</slug></area>
+<area><id>279</id><city_id>14</city_id><name>Pirojpur Sadar</name><slug>pirojpur-sadar</slug></area>
+<area><id>280</id><city_id>14</city_id><name>Pirojpur Sadar Hospital</name><slug>pirojpur-sadar-hospital</slug></area>
+<area><id>281</id><city_id>14</city_id><name>Pirojpur Sadar Thana</name><slug>pirojpur-sadar-thana</slug></area>
+<area><id>282</id><city_id>14</city_id><name>Pirojpur Surgicare</name><slug>pirojpur-surgicare</slug></area>
+<area><id>283</id><city_id>14</city_id><name>Pirojpur Town Club</name><slug>pirojpur-town-club</slug></area>
+<area><id>284</id><city_id>14</city_id><name>Pirojpur Ukil Para</name><slug>pirojpur-ukil-para</slug></area>
+<area><id>285</id><city_id>14</city_id><name>Rajar Hat</name><slug>rajar-hat</slug></area>
+<area><id>286</id><city_id>14</city_id><name>Sheik Para</name><slug>sheik-para</slug></area>
+<area><id>287</id><city_id>14</city_id><name>Shikha Office</name><slug>shikha-office</slug></area>
+<area><id>288</id><city_id>14</city_id><name>Shilarganj</name><slug>shilarganj</slug></area>
+<area><id>289</id><city_id>14</city_id><name>Sriramkathi</name><slug>sriramkathi</slug></area>
+<area><id>290</id><city_id>14</city_id><name>Swarupkathi</name><slug>swarupkathi</slug></area>
+<area><id>291</id><city_id>14</city_id><name>Tiarkhali</name><slug>tiarkhali</slug></area>
+<area><id>292</id><city_id>14</city_id><name>Tushkhali</name><slug>tushkhali</slug></area>
+<area><id>293</id><city_id>14</city_id><name>Yasinkhar Pol</name><slug>yasinkhar-pol</slug></area>
+</areas>

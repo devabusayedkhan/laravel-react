@@ -1,0 +1,16 @@
+<cities>
+  <city><id>1</id><division_id>1</division_id><name>Barguna</name><slug>barguna</slug></city>
+  <city><id>2</id><division_id>1</division_id><name>Barishal - Agailjhara</name><slug>barishal-agailjhara</slug></city>
+  <city><id>3</id><division_id>1</division_id><name>Barishal - Babuganj</name><slug>barishal-babuganj</slug></city>
+  <city><id>4</id><division_id>1</division_id><name>Barishal - Bakerganj</name><slug>barishal-bakerganj</slug></city>
+  <city><id>5</id><division_id>1</division_id><name>Barishal - Gouranadi</name><slug>barishal-gouranadi</slug></city>
+  <city><id>6</id><division_id>1</division_id><name>Barishal - Hizla</name><slug>barishal-hizla</slug></city>
+  <city><id>7</id><division_id>1</division_id><name>Barishal - Mehendiganj</name><slug>barishal-mehendiganj</slug></city>
+  <city><id>8</id><division_id>1</division_id><name>Barishal - Muladi</name><slug>barishal-muladi</slug></city>
+  <city><id>9</id><division_id>1</division_id><name>Barishal - Town</name><slug>barishal-town</slug></city>
+  <city><id>10</id><division_id>1</division_id><name>Barishal - Uzirpur</name><slug>barishal-uzirpur</slug></city>
+  <city><id>11</id><division_id>1</division_id><name>Bhola</name><slug>bhola</slug></city>
+  <city><id>12</id><division_id>1</division_id><name>Jhalokati</name><slug>jhalokati</slug></city>
+  <city><id>13</id><division_id>1</division_id><name>Patuakhali</name><slug>patuakhali</slug></city>
+  <city><id>14</id><division_id>1</division_id><name>Pirojpur</name><slug>pirojpur</slug></city>
+</cities>

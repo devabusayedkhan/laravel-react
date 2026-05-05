@@ -16,7 +16,7 @@
 
 	namespace App\Enums;
 
-	enum UsersRole:string
+	enum UserRole:string
 	{
     		case User = 'user';
     		case Admin = 'admin';
@@ -29,7 +29,7 @@
         	return [
             		'email_verified_at' => 'datetime',
             		'password' => 'hashed',
-            		'role' => UsersRole::class
+            		'role' => UserRole::class
         	];
     	}
 
@@ -39,7 +39,7 @@
             "name" => "Abu Sayed khan",
             "email" => "devabusayedkhan@gmail.com",
             "password" => Hash::make('22222222'),
-            "role" => UsersRole::Admin
+            "role" => UserRole::Admin
         ]);
    commend // php artisan db:seed
 
@@ -51,7 +51,7 @@
             		return redirect()->route('login');
         	}
         
-        	if (Auth::user()->role !== UsersRole::Admin) {
+        	if (Auth::user()->role !== UserRole::Admin) {
             		return redirect()->route('dashboard');
         	}
         	return $next($request);
@@ -74,6 +74,7 @@
         		return Inertia::render('admin/post');
     		})->name('admin.post');
 	});
+
 
 9. controllers/auth/AuthenticatedSessionController.php
 
